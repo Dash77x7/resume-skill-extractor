@@ -1,0 +1,28 @@
+Sample-Resume
+Akash Kumar
+Bangalore, Karnataka, India
+akash.kumar@email.com
+
+Objective:
+Passionate software engineer with experience in machine learning and cloud computing.
+Currently working at Google as a Senior Software Engineer.
+
+Education:
+Bachelor of Technology in Computer Science
+Indian Institute of Technology, Delhi
+
+Experience:
+Senior Software Engineer at Google, Bangalore (2020 - Present)
+- Developed machine learning models using TensorFlow and Python
+- Built data pipelines using AWS and Apache Spark
+- Implemented deep learning solutions using Keras
+
+Software Engineer at Amazon, Hyderabad (2018 - 2020)
+- Worked with Python and Django for backend development
+- Used Docker and Kubernetes for deployment
+- Managed databases using MySQL and MongoDB
+
+Skills:
+Python, TensorFlow, Keras, AWS, Docker, Kubernetes,
+Machine Learning, Deep Learning, MySQL, MongoDB,
+Apache Spark, Django, Git, Linux
